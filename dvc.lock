@@ -1,0 +1,14 @@
+schema: '2.0'
+stages:
+  remoteworking:
+    cmd: python data.py --force
+    deps:
+    - path: data/data.txt
+      hash: md5
+      md5: b162462d2dc012376c401cdc60f42a94
+      size: 24
+    outs:
+    - path: data/modified_data.txt
+      hash: md5
+      md5: d495b3577909919b07b21e2e7603532c
+      size: 32
