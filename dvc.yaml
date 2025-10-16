@@ -1,0 +1,7 @@
+stages:
+  remoteworking:
+    cmd: python data.py --force
+    deps:
+    - data/data.txt
+    outs:
+    - data/modified_data.txt
